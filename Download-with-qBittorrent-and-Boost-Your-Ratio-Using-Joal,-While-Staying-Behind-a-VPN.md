@@ -1,5 +1,3 @@
-Download with qBittorrent and Boost Your Ratio Using Joal, While Staying Behind a VPN
-
 This guide presents a Docker configuration for downloading torrents while simulating credible activity on trackers, all while staying behind a VPN.
 
 > ⚠️ This wiki is not designed to help or encourage you to download illegal content! You must comply with the legislation in your country. I cannot be held responsible for illegal activities resulting from your use.
